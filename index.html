@@ -148,7 +148,9 @@ footer b{color:var(--cream)}
 @media(max-width:900px){.cards{grid-template-columns:1fr 1fr}.split,.visit-grid{grid-template-columns:1fr}.items{grid-template-columns:1fr}}
 @media(max-width:640px){
   nav a:not(.nav-cta){display:none}
-  .brand span{display:none}
+  .brand{flex-direction:column;align-items:flex-start;gap:0;line-height:1.1}
+  .brand b{font-size:1.3rem}
+  .brand span{font-size:.6rem;letter-spacing:.2em}
   .bar{gap:10px}
   .hero-in{padding:48px 0 44px}
   .sec{padding:46px 0}
