@@ -140,7 +140,7 @@ nav a:hover{background:rgba(255,255,255,.09)}
 .panel p{color:#eddfc5}
 .contact-list{list-style:none;padding:0;margin:0 0 20px;display:grid;gap:12px}
 .contact-list a{font-weight:800;color:#fff;text-decoration:none;border-bottom:1px solid rgba(212,169,78,.6)}
-.map-panel{grid-column:1/-1;padding:14px}
+.map-panel{scroll-margin-top:76px;grid-column:1/-1;padding:14px}
 .map-frame{border:2px solid var(--gold);border-radius:14px;overflow:hidden;background:#241812;aspect-ratio:16/7}
 .map-frame iframe{width:100%;height:100%;border:0;display:block}
 .map-bar{display:flex;flex-wrap:wrap;align-items:center;gap:12px;margin-top:14px}
@@ -150,7 +150,9 @@ footer{background:#100705;color:#d9c6a6;padding:34px 0;font-size:.96rem}
 footer .wrap{display:flex;flex-wrap:wrap;gap:12px 28px;justify-content:space-between}
 footer b{color:var(--cream)}
 .bottombar{display:none}
-@media(max-width:900px){.cards{grid-template-columns:1fr 1fr}.split,.visit-grid{grid-template-columns:1fr}.items{grid-template-columns:1fr}}
+nav a{white-space:nowrap}
+@media(max-width:900px){.brand{flex-direction:column;align-items:flex-start;gap:0;line-height:1.1}.brand b{font-size:1.3rem}.brand span{font-size:.6rem;letter-spacing:.2em}nav a{font-size:.86rem;padding:10px 8px}.cards{grid-template-columns:1fr 1fr}.split,.visit-grid{grid-template-columns:1fr}.items{grid-template-columns:1fr}}
+@media(max-width:760px){nav a:nth-child(4){display:none}}
 @media(max-width:640px){
   .map-frame{aspect-ratio:4/3}
   nav a:not(.nav-cta){display:none}
@@ -181,7 +183,7 @@ footer b{color:var(--cream)}
   <div class="wrap bar">
     <a class="brand" href="#topo"><b>PIANOS</b><span>Bar &amp; Restaurante</span></a>
     <nav aria-label="Navegação">
-      <a href="#destaques">Destaques</a><a href="#cardapio">Cardápio</a><a href="#adega">Adega</a><a href="#sobre">A casa</a><a href="#visita">Visita</a>
+      <a href="#destaques">Destaques</a><a href="#cardapio">Cardápio</a><a href="#adega">Adega</a><a href="#sobre">A casa</a><a href="#visita">Visita</a><a href="#como-chegar">Como chegar</a>
       <a class="btn btn-gold nav-cta" href="https://wa.me/5564981001923?text=Ol%C3%A1!%20Quero%20reservar%20uma%20mesa%20no%20Pianos%20Bar." target="_blank" rel="noopener">Reservar</a>
     </nav>
   </div>
@@ -327,7 +329,7 @@ footer b{color:var(--cream)}
             <a class="btn btn-gold" href="https://wa.me/5564981001923?text=Ol%C3%A1!%20Quero%20reservar%20uma%20mesa%20no%20Pianos%20Bar." target="_blank" rel="noopener">Reservar no WhatsApp</a>
           </div>
         </div>
-        <div class="panel map-panel">
+        <div class="panel map-panel" id="como-chegar">
           <div class="map-frame"><iframe title="Mapa: Pianos Bar e Restaurante, R. São Benedito, 100, Caldas Novas" loading="lazy" referrerpolicy="no-referrer-when-downgrade" src="https://www.google.com/maps?q=Pianos+Bar+R.+S%C3%A3o+Benedito+100+Caldas+Novas+GO&amp;output=embed"></iframe></div>
           <div class="map-bar">
             <p>R. São Benedito, 100 · Caldas Novas – GO</p>
